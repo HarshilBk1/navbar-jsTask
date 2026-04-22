@@ -1,0 +1,134 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .col-2 {
+        width: 16.66%;
+
+    }
+
+    .col-10 {
+        display: flex;
+        justify-content: end;
+        width: 83.3%;
+        align-items: center;
+    }
+
+    .row {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar {
+        width: 1200px;
+        padding: 20px 10px;
+        background-color: white;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        margin: 0px auto;
+        position: fixed;
+        top: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 10px;
+    }
+
+    img {
+        width: 32px;
+        display: none;
+    }
+
+    .logo {
+        color: orangered;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .list {
+        width: 200px;
+        background-color: white;
+        position: absolute;
+        top: 100px;
+        right: 20px;
+    }
+
+    .col-10 ul {
+        display: flex;
+    }
+
+    ul li {
+        margin-right: 15px;
+    }
+
+    ul li a {
+        transition: all 0.3s;
+    }
+
+    ul li a:hover {
+        color: orangered;
+    }
+
+    .banner-section {
+        width: 100%;
+        height: 700px;
+        background-image: url('https://img.freepik.com/free-photo/commercial-trucks-lined-up-logistics-hub-sunset_84443-73979.jpg?semt=ais_hybrid&w=740&q=80');
+        background-repeat: no-repeat;
+        object-fit: cover;
+        background-size: cover;
+    }
+
+    @media (max-width : 768px) {
+        .navbar {
+            width: 100%;
+        }
+
+        .col-10 ul {
+            display: none;
+        }
+
+        img {
+            display: inline;
+        }
+
+        .menu ul {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu {
+            width: 200px;
+            /* height: 200px; */
+            background-color: #f9f9f9;
+            position: absolute;
+            top: 80px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            right: 20px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .col-10 .menu ul li {
+            margin-bottom: 50px;
+        }
+    }
+
+    @media (max-width:1199px) {
+        .navbar {
+            width: 100%;
+        }
+
+    }
